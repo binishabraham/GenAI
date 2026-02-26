@@ -1,0 +1,196 @@
+/opt/anaconda3/envs/AL_ML/bin/python /Users/binishabraham/Desktop/Learning/HuggingFace/hf_pipeline.py
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % /opt/anaconda3/envs/AL_ML/bin/python /Users/binishabraham/Desktop/Learning/HuggingFace/hf_pipeline.py
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+Traceback (most recent call last):
+  File "/Users/binishabraham/Desktop/Learning/HuggingFace/hf_pipeline.py", line 1, in <module>
+    from transformers import pipeline
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/__init__.py", line 26, in <module>
+    from . import dependency_versions_check
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/dependency_versions_check.py", line 57, in <module>
+    require_version_core(deps[pkg])
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/utils/versions.py", line 117, in require_version_core
+    return require_version(requirement, hint)
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/utils/versions.py", line 111, in require_version
+    _compare_versions(op, got_ver, want_ver, requirement, pkg, hint)
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/utils/versions.py", line 44, in _compare_versions
+    raise ImportError(
+ImportError: tokenizers>=0.11.1,!=0.11.3,<0.14 is required for a normal functioning of this module, but found tokenizers==0.21.1.
+Try: pip install transformers -U or pip install -e '.[dev]' if you're working with git main
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % pip install transformers -U
+Collecting transformers
+  Downloading transformers-4.51.1-py3-none-any.whl (10.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.4/10.4 MB 57.3 MB/s eta 0:00:00
+Collecting safetensors>=0.4.3
+  Downloading safetensors-0.5.3-cp38-abi3-macosx_10_12_x86_64.whl (436 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 436.9/436.9 kB 39.7 MB/s eta 0:00:00
+Requirement already satisfied: regex!=2019.12.17 in /opt/anaconda3/lib/python3.9/site-packages (from transformers) (2022.7.9)
+Requirement already satisfied: pyyaml>=5.1 in /opt/anaconda3/lib/python3.9/site-packages (from transformers) (6.0)
+Collecting tokenizers<0.22,>=0.21
+  Downloading tokenizers-0.21.1-cp39-abi3-macosx_10_12_x86_64.whl (2.8 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.8/2.8 MB 62.4 MB/s eta 0:00:00
+Collecting huggingface-hub<1.0,>=0.30.0
+  Downloading huggingface_hub-0.30.2-py3-none-any.whl (481 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 481.4/481.4 kB 45.8 MB/s eta 0:00:00
+Requirement already satisfied: requests in /opt/anaconda3/lib/python3.9/site-packages (from transformers) (2.28.1)
+Requirement already satisfied: numpy>=1.17 in /opt/anaconda3/lib/python3.9/site-packages (from transformers) (1.21.5)
+Requirement already satisfied: filelock in /opt/anaconda3/lib/python3.9/site-packages (from transformers) (3.6.0)
+Requirement already satisfied: tqdm>=4.27 in /opt/anaconda3/lib/python3.9/site-packages (from transformers) (4.64.1)
+Requirement already satisfied: packaging>=20.0 in /opt/anaconda3/lib/python3.9/site-packages (from transformers) (21.3)
+Collecting fsspec>=2023.5.0
+  Downloading fsspec-2025.3.2-py3-none-any.whl (194 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 194.4/194.4 kB 30.0 MB/s eta 0:00:00
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /opt/anaconda3/lib/python3.9/site-packages (from huggingface-hub<1.0,>=0.30.0->transformers) (4.3.0)
+Requirement already satisfied: pyparsing!=3.0.5,>=2.0.2 in /opt/anaconda3/lib/python3.9/site-packages (from packaging>=20.0->transformers) (3.0.9)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers) (2022.9.24)
+Requirement already satisfied: urllib3<1.27,>=1.21.1 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers) (1.26.11)
+Requirement already satisfied: idna<4,>=2.5 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers) (3.3)
+Requirement already satisfied: charset-normalizer<3,>=2 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers) (2.0.4)
+Installing collected packages: safetensors, fsspec, huggingface-hub, tokenizers, transformers
+  Attempting uninstall: fsspec
+    Found existing installation: fsspec 2022.7.1
+    Uninstalling fsspec-2022.7.1:
+      Successfully uninstalled fsspec-2022.7.1
+Successfully installed fsspec-2025.3.2 huggingface-hub-0.30.2 safetensors-0.5.3 tokenizers-0.21.1 transformers-4.51.1
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % 
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % /opt/anaconda3/envs/AL_ML/bin/python /Users/binishabraham/Desktop/Learning/HuggingFace/hf_pipeline.py
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+Intel MKL WARNING: Support of Intel(R) Streaming SIMD Extensions 4.2 (Intel(R) SSE4.2) enabled only processors has been deprecated. Intel oneAPI Math Kernel Library 2025.0 will require Intel(R) Advanced Vector Extensions (Intel(R) AVX) instructions.
+Traceback (most recent call last):
+  File "/Users/binishabraham/Desktop/Learning/HuggingFace/hf_pipeline.py", line 1, in <module>
+    from transformers import pipeline
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/__init__.py", line 26, in <module>
+    from . import dependency_versions_check
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/dependency_versions_check.py", line 57, in <module>
+    require_version_core(deps[pkg])
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/utils/versions.py", line 117, in require_version_core
+    return require_version(requirement, hint)
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/utils/versions.py", line 111, in require_version
+    _compare_versions(op, got_ver, want_ver, requirement, pkg, hint)
+  File "/opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/transformers/utils/versions.py", line 44, in _compare_versions
+    raise ImportError(
+ImportError: tokenizers>=0.11.1,!=0.11.3,<0.14 is required for a normal functioning of this module, but found tokenizers==0.21.1.
+Try: pip install transformers -U or pip install -e '.[dev]' if you're working with git main
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % pip uninstall tokenizers
+Found existing installation: tokenizers 0.21.1
+Uninstalling tokenizers-0.21.1:
+  Would remove:
+    /opt/anaconda3/lib/python3.9/site-packages/tokenizers-0.21.1.dist-info/*
+    /opt/anaconda3/lib/python3.9/site-packages/tokenizers/*
+Proceed (Y/n)? Y
+  Successfully uninstalled tokenizers-0.21.1
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % pip install tokenizers==0.13.3
+Collecting tokenizers==0.13.3
+  Downloading tokenizers-0.13.3-cp39-cp39-macosx_10_11_x86_64.whl (4.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.0/4.0 MB 39.2 MB/s eta 0:00:00
+Installing collected packages: tokenizers
+ERROR: pip's dependency resolver does not currently take into account all the packages that are installed. This behaviour is the source of the following dependency conflicts.
+transformers 4.51.1 requires tokenizers<0.22,>=0.21, but you have tokenizers 0.13.3 which is incompatible.
+Successfully installed tokenizers-0.13.3
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % pip uninstall transformers 
+Found existing installation: transformers 4.51.1
+Uninstalling transformers-4.51.1:
+  Would remove:
+    /opt/anaconda3/bin/transformers-cli
+    /opt/anaconda3/lib/python3.9/site-packages/transformers-4.51.1.dist-info/*
+    /opt/anaconda3/lib/python3.9/site-packages/transformers/*
+Proceed (Y/n)? Y
+  Successfully uninstalled transformers-4.51.1
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % pip install transformers==4.28.0
+Collecting transformers==4.28.0
+  Downloading transformers-4.28.0-py3-none-any.whl (7.0 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.0/7.0 MB 45.7 MB/s eta 0:00:00
+Requirement already satisfied: tokenizers!=0.11.3,<0.14,>=0.11.1 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (0.13.3)
+Requirement already satisfied: regex!=2019.12.17 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (2022.7.9)
+Requirement already satisfied: huggingface-hub<1.0,>=0.11.0 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (0.30.2)
+Requirement already satisfied: tqdm>=4.27 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (4.64.1)
+Requirement already satisfied: requests in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (2.28.1)
+Requirement already satisfied: filelock in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (3.6.0)
+Requirement already satisfied: numpy>=1.17 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (1.21.5)
+Requirement already satisfied: pyyaml>=5.1 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (6.0)
+Requirement already satisfied: packaging>=20.0 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0) (21.3)
+Requirement already satisfied: fsspec>=2023.5.0 in /opt/anaconda3/lib/python3.9/site-packages (from huggingface-hub<1.0,>=0.11.0->transformers==4.28.0) (2025.3.2)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /opt/anaconda3/lib/python3.9/site-packages (from huggingface-hub<1.0,>=0.11.0->transformers==4.28.0) (4.3.0)
+Requirement already satisfied: pyparsing!=3.0.5,>=2.0.2 in /opt/anaconda3/lib/python3.9/site-packages (from packaging>=20.0->transformers==4.28.0) (3.0.9)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0) (2022.9.24)
+Requirement already satisfied: urllib3<1.27,>=1.21.1 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0) (1.26.11)
+Requirement already satisfied: charset-normalizer<3,>=2 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0) (2.0.4)
+Requirement already satisfied: idna<4,>=2.5 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0) (3.3)
+Installing collected packages: transformers
+
+===== STilll not working , tried following
+
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % pip uninstall transformers
+Found existing installation: transformers 4.28.0
+Uninstalling transformers-4.28.0:
+  Would remove:
+    /opt/anaconda3/bin/transformers-cli
+    /opt/anaconda3/lib/python3.9/site-packages/transformers-4.28.0.dist-info/*
+    /opt/anaconda3/lib/python3.9/site-packages/transformers/*
+Proceed (Y/n)? Y
+  Successfully uninstalled transformers-4.28.0
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % pip install git+https://github.com/huggingface/transformers@cae78c46d
+Collecting git+https://github.com/huggingface/transformers@cae78c46d
+  Cloning https://github.com/huggingface/transformers (to revision cae78c46d) to /private/var/folders/rt/tsrhdsm113nb1l8k7tptj8d40000gn/T/pip-req-build-fh1bgw0c
+  Running command git clone --filter=blob:none --quiet https://github.com/huggingface/transformers /private/var/folders/rt/tsrhdsm113nb1l8k7tptj8d40000gn/T/pip-req-build-fh1bgw0c
+  WARNING: Did not find branch or tag 'cae78c46d', assuming revision or ref.
+  Running command git checkout -q cae78c46d
+  Resolved https://github.com/huggingface/transformers to commit cae78c46d
+  Installing build dependencies ... done
+  Getting requirements to build wheel ... done
+  Preparing metadata (pyproject.toml) ... done
+Requirement already satisfied: numpy>=1.17 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (1.21.5)
+Requirement already satisfied: pyyaml>=5.1 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (6.0)
+Requirement already satisfied: huggingface-hub<1.0,>=0.11.0 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (0.30.2)
+Collecting tokenizers!=0.11.3,<0.14,>=0.11.1
+  Using cached tokenizers-0.13.3-cp39-cp39-macosx_10_11_x86_64.whl (4.0 MB)
+Requirement already satisfied: regex!=2019.12.17 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (2022.7.9)
+Requirement already satisfied: filelock in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (3.6.0)
+Requirement already satisfied: tqdm>=4.27 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (4.64.1)
+Requirement already satisfied: requests in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (2.28.1)
+Requirement already satisfied: packaging>=20.0 in /opt/anaconda3/lib/python3.9/site-packages (from transformers==4.28.0.dev0) (21.3)
+Requirement already satisfied: fsspec>=2023.5.0 in /opt/anaconda3/lib/python3.9/site-packages (from huggingface-hub<1.0,>=0.11.0->transformers==4.28.0.dev0) (2025.3.2)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in /opt/anaconda3/lib/python3.9/site-packages (from huggingface-hub<1.0,>=0.11.0->transformers==4.28.0.dev0) (4.3.0)
+Requirement already satisfied: pyparsing!=3.0.5,>=2.0.2 in /opt/anaconda3/lib/python3.9/site-packages (from packaging>=20.0->transformers==4.28.0.dev0) (3.0.9)
+Requirement already satisfied: charset-normalizer<3,>=2 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0.dev0) (2.0.4)
+Requirement already satisfied: idna<4,>=2.5 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0.dev0) (3.3)
+Requirement already satisfied: certifi>=2017.4.17 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0.dev0) (2022.9.24)
+Requirement already satisfied: urllib3<1.27,>=1.21.1 in /opt/anaconda3/lib/python3.9/site-packages (from requests->transformers==4.28.0.dev0) (1.26.11)
+Building wheels for collected packages: transformers
+  Building wheel for transformers (pyproject.toml) ... done
+  Created wheel for transformers: filename=transformers-4.28.0.dev0-py3-none-any.whl size=6827874 sha256=5844a22e20ca6e88fa8e22e41ca9fc033731599b69b6ffe2012387df7d1563d3
+  Stored in directory: /private/var/folders/rt/tsrhdsm113nb1l8k7tptj8d40000gn/T/pip-ephem-wheel-cache-2dxbbkow/wheels/c9/89/02/45db90f44c1c3d080ee1f9a95132c50e334e273439fde99741
+Successfully built transformers
+Installing collected packages: tokenizers, transformers
+Successfully installed tokenizers-0.13.3 transformers-4.28.0.dev0
+(AL_ML) (base) binishabraham@Binishs-MBP-2 ~ % 
+
+============= FOllowing fixed issue
+(AL_ML) binishabraham@Binishs-MBP-2 ~ % pip uninstall tokenizers
+Found existing installation: tokenizers 0.13.3
+Uninstalling tokenizers-0.13.3:
+  Would remove:
+    /opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/tokenizers-0.13.3.dist-info/*
+    /opt/anaconda3/envs/AL_ML/lib/python3.9/site-packages/tokenizers/*
+Proceed (Y/n)? Y
+  Successfully uninstalled tokenizers-0.13.3
+(AL_ML) binishabraham@Binishs-MBP-2 ~ % pip install tokenizers==0.13.2                                             
+Collecting tokenizers==0.13.2
+  Downloading tokenizers-0.13.2-cp39-cp39-macosx_10_11_x86_64.whl.metadata (6.7 kB)
+Downloading tokenizers-0.13.2-cp39-cp39-macosx_10_11_x86_64.whl (3.8 MB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.8/3.8 MB 20.8 MB/s eta 0:00:00
+Installing collected packages: tokenizers
+  Attempting uninstall: tokenizers
+    Found existing installation: tokenizers 0.21.1
+    Uninstalling tokenizers-0.21.1:
+      Successfully uninstalled tokenizers-0.21.1
+Successfully installed tokenizers-0.13.2
+(AL_ML) binishabraham@Binishs-MBP-2 ~ % 
+
+===== Nothing worked ====
+Created new conda environment and performed the following
+pip install torch torchvision
+pip install transformers
+pip uninstall numpy
+pip install numpy==1.26.4
+ 

@@ -1,0 +1,14 @@
+welcome	1
+to	1
+python	1
+i	1
+like	1
+python	1
+very	1
+much	1
+welcome	1
+to	1
+the	1
+world	1
+of	1
+python	1

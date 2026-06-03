@@ -1,0 +1,3 @@
+welcome to python
+I like python very much
+welcome to the world of python 
